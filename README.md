@@ -4,9 +4,11 @@ Projet d'aurele : un robot de trading qui surveille les marchés, envoie une not
 
 > ⚠️ Rien ici n'est un conseil financier. Tous les résultats sont des **backtests** (tests sur le passé). Le robot tourne **uniquement sur un compte démo**. Il refuse de tourner sur un compte réel tant que `InpAllowRealAccount = false`.
 
-## 1. Où on en est (03/11/2026)
+## 1. Où on en est (17/12/2026)
 
-- **Robot en démo : `sans_yen/DayTrader_MT5_v107.mq5` (v1.07)** sur DE40 (DAX) en 15 minutes, en démo depuis le 03/11/2026 à 15h07 (heure de Paris), à la place de la v1.06. Magic numbers 26110700 à 26110704.
+- **Robot en démo : `sans_yen/DayTrader_MT5_v113.mq5` (v1.13)** depuis le 14/11/2026 à 12h41 (heure de Paris), magics 26111300 à 26111306 : mise par ligne + taille des lots calculée par le broker. Le DE40 n'est pas tradable chez MetaQuotes-Demo (19/11) : seules les lignes or et crypto (ETF FBTC, ETHE) passent des ordres.
+- **Dernière version : `sans_yen/DayTrader_MT5_v114.mq5` (v1.14), prête, NON compilée, NON déployée**, magics 26111400 à 26111406. Correctifs O à U : stop recalé sur le prix obtenu, tout fermé le vendredi à 20h serveur, fermeture si MT5 s'arrête un vendredi, nouvel essai de fermeture toutes les 5 min, plus d'entrée 15 min avant la fermeture, capital lu à 0 ignoré par le coupe-circuit, ordre limite ORIB qui expire à 22h15 serveur. Test sur 1 an à 100 €/trade : +10 674 € (v1.10 : +11 510 €, l'écart vient de la fermeture du vendredi). Détail dans `JOURNAL_DES_CHANGEMENTS.md`.
+- Historique : v1.07 en démo du 03/11 15h07 au 03/11 16h17, puis v1.08, v1.09 (03/11 16h33 → 14/11 12h41), puis v1.13. Les v1.10 (crypto), v1.11 et v1.12 n'ont jamais tourné seules en démo.
 - Réglages de la démo : 200 € risqués par trade à l'achat et à la vente, perte max de 600 € par jour, coupe-circuit à −20 %.
 - **Notifications : `notifications/TradeNotifier.mq5`** (sur un graphique EURUSD) envoie une alerte à chaque trade et un récap à 22h. Le robot lui passe les infos par des fichiers « outbox » (format dans `sans_yen/FORMAT_OUTBOX.md`).
 - Pas de paire en yen (choix d'aurele).
@@ -50,8 +52,9 @@ Le détail de chaque test et de chaque changement est dans `JOURNAL_DES_CHANGEME
 
 | Dossier / fichier | Contenu |
 |---|---|
-| `sans_yen/` | **Le robot actuel** : DayTrader v1.01 à v1.07, scripts de recherche day trading, scripts d'export M5/M15, analyse des pertes |
-| `sans_yen/deploy106/`, `sans_yen/deploy107/` | ce qui a servi à passer la démo en v1.06 puis en v1.07 (script + modèle de graphique) |
+| `sans_yen/` | **Le robot actuel** : DayTrader v1.01 à v1.14, scripts de recherche day trading, scripts d'export M5/M15, analyse des pertes |
+| `sans_yen/deploy106/` à `sans_yen/deploy114/` | script + modèle de graphique pour passer la démo à chaque version (deploy114 : prêt, pas encore utilisé) |
+| `crypto/`, `dax_etf/`, `dax_fantome/`, `ant_fantome/`, `bilans/`, `scalping/` | tests crypto (ETF), DAX par ETF, DAX « fantôme » (trades simulés sur les prix live), action ANT, bilans de la démo, recherche scalping (rejetée) |
 | `notifications/` | TradeNotifier (alertes MT5 / Telegram) et son guide |
 | `robuste/` | tests de robustesse : diagnostic, boucle de correctifs, Apprenti, labo, Supertrend, tous les marchés, carnets de trades |
 | `or/` | recherche sur l'or (sessions, version évolutive) |

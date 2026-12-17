@@ -1,0 +1,26 @@
+champ,valeur
+symbole,ETHE
+description,GRAYSCALE ETHEREUM TR ETH
+devise_profit,USD
+digits,2
+point,0.01000000
+taille_contrat,1.0000
+tick_size,0.01000000
+tick_value,0.01000000
+volume_min,1.0000
+volume_pas,1.0000
+volume_max,1000000.0000
+spread_actuel_points,0
+stops_level_points,5
+swap_achat,0.0000
+swap_vente,0.0000
+swap_mode,0
+mode_trading,4
+marge_initiale,0.0000
+seance_dim,fermee
+seance_lun,16:30-23:00 
+seance_mar,16:30-23:00 
+seance_mer,16:30-23:00 
+seance_jeu,16:30-23:00 
+seance_ven,16:30-23:00 
+seance_sam,fermee

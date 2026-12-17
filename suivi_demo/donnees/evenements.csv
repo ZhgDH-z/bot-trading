@@ -1,0 +1,286 @@
+date,heure,type,texte
+2026-11-03,02h50,Robot (re)lancé,DayTrader v1.06 actif
+2026-11-03,03h09,Algo Trading,Algo Trading activé
+2026-11-03,08h14,Connexion,MT5 connecté au serveur démo
+2026-11-03,10h52,Rapport,☀ RAPPORT DU MATIN - 03/11 10h52 (Paris)
+2026-11-03,10h52,Connexion,MT5 connecté au serveur démo
+2026-11-03,11h00,Ordre refusé,ERREUR ouverture DAXST DE40 : code 10027 (auto trading disabled by client) | derniere erreur 4752 -> ordre refuse : le robot n'avait pas l'autorisation de trader (case Algo Trading)
+2026-11-03,12h11,Connexion,MT5 connecté au serveur démo
+2026-11-03,12h32,Robot (re)lancé,DayTrader v1.06 actif
+2026-11-03,12h34,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-03,13h46,Robot (re)lancé,DayTrader v1.06 actif
+2026-11-03,13h46,Connexion,MT5 connecté au serveur démo
+2026-11-03,13h51,Connexion,MT5 connecté au serveur démo
+2026-11-03,13h52,Connexion,MT5 connecté au serveur démo
+2026-11-03,13h53,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-03,13h54,Robot (re)lancé,DayTrader v1.06 actif
+2026-11-03,13h54,Connexion,MT5 connecté au serveur démo
+2026-11-03,15h07,Robot (re)lancé,DayTrader v1.07 actif
+2026-11-03,16h17,Robot (re)lancé,DayTrader v1.08 actif
+2026-11-03,16h33,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-03,20h16,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-04,13h14,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-04,13h14,Connexion,MT5 connecté au serveur démo
+2026-11-04,13h15,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-05,13h23,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-05,13h23,Connexion,MT5 connecté au serveur démo
+2026-11-05,13h23,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-06,12h35,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-06,12h35,Connexion,MT5 connecté au serveur démo
+2026-11-06,13h29,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-06,15h50,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-06,15h50,Connexion,MT5 connecté au serveur démo
+2026-11-06,16h17,Algo Trading,Algo Trading COUPÉ : le robot ne peut plus trader
+2026-11-06,16h17,Algo Trading,Algo Trading activé
+2026-11-06,16h29,Connexion,MT5 connecté au serveur démo
+2026-11-06,16h31,Connexion,MT5 connecté au serveur démo
+2026-11-06,17h14,Ordre en attente,"ORIB : ordre limite pose. cassure haussiere de l'Initial Balance 4057.39-4029.83, entree au retour a 4050.50"
+2026-11-06,20h19,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-06,21h12,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-06,21h12,Ordre en attente,"ORIB : ordre limite pose. cassure haussiere de l'Initial Balance 4057.39-4029.83, entree au retour a 4050.50"
+2026-11-06,21h12,Connexion,MT5 connecté au serveur démo
+2026-11-06,21h15,Ordre annulé,"ordre 11288903576 (achat limite 1.2 lot XAUUSD) annulé, jamais exécuté"
+2026-11-06,21h15,Ordre annulé,"ordre 11285686504 (achat limite 1.2 lot XAUUSD) annulé, jamais exécuté"
+2026-11-06,21h24,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-09,16h33,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-09,16h33,Connexion,MT5 connecté au serveur démo
+2026-11-09,16h33,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-10,14h41,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-10,14h41,Connexion,MT5 connecté au serveur démo
+2026-11-10,14h41,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-10,17h58,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-11,15h39,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-11,15h39,Connexion,MT5 connecté au serveur démo
+2026-11-11,15h39,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-12,20h00,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-12,20h00,Connexion,MT5 connecté au serveur démo
+2026-11-12,20h07,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-13,11h48,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-13,11h48,Connexion,MT5 connecté au serveur démo
+2026-11-13,11h49,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-13,11h49,Rapport,☀ RAPPORT DU MATIN - 13/11 11h49 (Paris)
+2026-11-13,13h23,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-13,13h24,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-13,13h24,Connexion,MT5 connecté au serveur démo
+2026-11-13,14h08,Algo Trading,Algo Trading COUPÉ : le robot ne peut plus trader
+2026-11-13,14h22,Algo Trading,Algo Trading activé
+2026-11-13,14h31,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-14,12h37,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-14,12h37,Algo Trading,Algo Trading COUPÉ : le robot ne peut plus trader
+2026-11-14,12h37,Algo Trading,Algo Trading activé
+2026-11-14,12h37,Rapport,☾ RAPPORT DU SOIR - 14/11 12h37 (Paris)
+2026-11-14,12h37,Connexion,MT5 connecté au serveur démo
+2026-11-14,12h38,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-14,12h39,Robot (re)lancé,DayTrader v1.09 actif
+2026-11-14,12h39,Rapport,☾ RAPPORT DU SOIR - 14/11 12h39 (Paris)
+2026-11-14,12h39,Connexion,MT5 connecté au serveur démo
+2026-11-14,12h41,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-14,12h41,Rapport,☾ RAPPORT DU SOIR - 14/11 12h41 (Paris)
+2026-11-14,12h44,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-16,19h38,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-16,19h38,Ordre en attente,"ORIB : ordre limite pose. cassure baissiere de l'Initial Balance 3888.92-3863.45, entree au retour a 3869.82"
+2026-11-16,19h38,Connexion,MT5 connecté au serveur démo
+2026-11-16,21h15,Ordre annulé,"ordre 11423287901 (vente limite 0.33 lot XAUUSD) annulé, jamais exécuté"
+2026-11-16,22h05,Rapport,☾ RAPPORT DU SOIR - 16/11 22h05 (Paris)
+2026-11-16,22h06,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-17,13h43,Connexion,MT5 connecté au serveur démo
+2026-11-17,13h44,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-17,13h45,Connexion,MT5 connecté au serveur démo
+2026-11-17,16h33,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-17,16h34,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-17,16h34,Connexion,MT5 connecté au serveur démo
+2026-11-17,17h35,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-17,18h10,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-17,18h10,Connexion,MT5 connecté au serveur démo
+2026-11-17,18h52,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-18,11h56,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-18,11h56,Fermeture en attente,"Fermeture de CRYPTOBRK FBTC impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-18,11h56,Fermeture en attente,"Fermeture de CRYPTOBRK ETHE impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-18,11h56,Rapport,☀ RAPPORT DU MATIN - 18/11 11h56 (Paris)
+2026-11-18,11h56,Connexion,MT5 connecté au serveur démo
+2026-11-18,12h04,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-18,12h04,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-18,12h04,Connexion,MT5 connecté au serveur démo
+2026-11-18,16h45,Ordre en attente,"ORIB : ordre limite pose. cassure baissiere de l'Initial Balance 3779.30-3751.69, entree au retour a 3758.59"
+2026-11-18,19h30,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h32,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h33,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h34,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h35,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h36,Connexion,MT5 connecté au serveur démo
+2026-11-18,19h37,Connexion,MT5 connecté au serveur démo
+2026-11-18,21h15,Ordre annulé,"ordre 11464540563 (vente limite 0.3 lot XAUUSD) annulé, jamais exécuté"
+2026-11-18,22h05,Rapport,☾ RAPPORT DU SOIR - 18/11 22h05 (Paris)
+2026-11-19,00h45,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-19,09h36,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-19,09h36,Connexion,MT5 connecté au serveur démo
+2026-11-19,09h37,Rapport,☀ RAPPORT DU MATIN - 19/11 09h37 (Paris)
+2026-11-19,13h15,Ordre refusé,ERREUR ouverture DAXST DE40 : code 10017 (trade disabled) | derniere erreur 4756
+2026-11-19,16h45,Ordre en attente,"ORIB : ordre limite pose. cassure baissiere de l'Initial Balance 3717.56-3685.82, entree au retour a 3693.76"
+2026-11-19,17h25,Connexion,MT5 connecté au serveur démo
+2026-11-19,17h28,Connexion,MT5 connecté au serveur démo
+2026-11-19,21h15,Ordre annulé,"ordre 11486153314 (vente limite 0.26 lot XAUUSD) annulé, jamais exécuté"
+2026-11-19,22h05,Rapport,☾ RAPPORT DU SOIR - 19/11 22h05 (Paris)
+2026-11-20,08h45,Rapport,☀ RAPPORT DU MATIN - 20/11 08h45 (Paris)
+2026-11-20,09h15,Ordre refusé,ERREUR ouverture DAX1B DE40 : code 10017 (trade disabled) | derniere erreur 4756
+2026-11-20,17h26,Connexion,MT5 connecté au serveur démo
+2026-11-20,20h10,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-21,15h17,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-21,15h17,Fermeture en attente,"Fermeture de ORTEND XAUUSD impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-21,15h17,Fermeture en attente,"Fermeture de ORBREAK XAUUSD impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-21,15h17,Fermeture en attente,"Fermeture de CRYPTOBRK FBTC impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-21,15h17,Fermeture en attente,"Fermeture de CRYPTOBRK ETHE impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-21,15h17,Rapport,☾ RAPPORT DU SOIR - 21/11 15h17 (Paris)
+2026-11-21,15h17,Connexion,MT5 connecté au serveur démo
+2026-11-22,00h00,Fermeture en attente,"Fermeture de ORTEND XAUUSD impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-22,00h00,Fermeture en attente,"Fermeture de ORBREAK XAUUSD impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-22,00h00,Fermeture en attente,"Fermeture de CRYPTOBRK FBTC impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-22,00h00,Fermeture en attente,"Fermeture de CRYPTOBRK ETHE impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-22,04h05,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h08,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h11,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h14,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h17,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h20,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10012 (timeout) | derniere erreur 4756
+2026-11-22,04h21,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h21,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h21,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h21,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h22,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h22,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h22,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h22,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h23,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h23,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h23,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h23,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h24,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h24,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h24,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h24,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h25,Ordre refusé,ERREUR fermeture ORTEND XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h25,Ordre refusé,ERREUR fermeture ORBREAK XAUUSD : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h25,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h25,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-22,04h25,Connexion,MT5 connecté au serveur démo
+2026-11-22,07h10,Connexion,MT5 connecté au serveur démo
+2026-11-22,12h16,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-22,12h16,Connexion,MT5 connecté au serveur démo
+2026-11-22,12h16,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-22,12h18,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-22,12h18,Rapport,☾ RAPPORT DU SOIR - 22/11 12h18 (Paris)
+2026-11-22,12h18,Connexion,MT5 connecté au serveur démo
+2026-11-22,19h42,Connexion,MT5 connecté au serveur démo
+2026-11-22,22h05,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-23,09h45,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-23,09h45,Fermeture en attente,"Fermeture de CRYPTOBRK FBTC impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-23,09h45,Fermeture en attente,"Fermeture de CRYPTOBRK ETHE impossible : marche ferme, le robot reessaie jusqu'a l'ouverture"
+2026-11-23,09h45,Rapport,☀ RAPPORT DU MATIN - 23/11 09h45 (Paris)
+2026-11-23,09h45,Connexion,MT5 connecté au serveur démo
+2026-11-23,09h46,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-23,09h46,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-23,09h46,Connexion,MT5 connecté au serveur démo
+2026-11-23,09h55,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10031 (no connection) | derniere erreur 4756
+2026-11-23,09h55,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10031 (no connection) | derniere erreur 4756
+2026-11-23,09h55,Connexion,MT5 connecté au serveur démo
+2026-11-23,15h30,Ordre refusé,ERREUR fermeture CRYPTOBRK FBTC : code 10036 (position closed) | derniere erreur 4756
+2026-11-23,15h30,Ordre refusé,ERREUR fermeture CRYPTOBRK ETHE : code 10036 (position closed) | derniere erreur 4756
+2026-11-24,14h21,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-24,14h21,Connexion,MT5 connecté au serveur démo
+2026-11-24,16h44,Ordre en attente,"ORIB : ordre limite pose. cassure baissiere de l'Initial Balance 3632.11-3582.48, entree au retour a 3594.89"
+2026-11-24,17h31,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-24,18h07,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-24,18h07,Connexion,MT5 connecté au serveur démo
+2026-11-24,20h39,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-25,12h36,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-25,12h36,Connexion,MT5 connecté au serveur démo
+2026-11-25,12h45,Connexion,MT5 connecté au serveur démo
+2026-11-25,14h12,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-26,14h27,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-26,14h27,Connexion,MT5 connecté au serveur démo
+2026-11-26,22h05,Rapport,☾ RAPPORT DU SOIR - 26/11 22h05 (Paris)
+2026-11-27,00h08,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-11-27,12h57,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-27,12h57,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-11-27,12h57,Connexion,MT5 connecté au serveur démo
+2026-11-27,13h01,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-29,15h13,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-29,15h13,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-11-29,15h13,Connexion,MT5 connecté au serveur démo
+2026-11-29,15h14,Rapport,☾ RAPPORT DU SOIR - 29/11 15h14 (Paris)
+2026-11-29,15h14,Algo Trading,Algo Trading COUPÉ : le robot ne peut plus trader
+2026-11-29,15h14,Algo Trading,Algo Trading activé
+2026-11-29,15h15,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-29,15h16,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-29,15h16,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-11-29,15h16,Rapport,☾ RAPPORT DU SOIR - 29/11 15h16 (Paris)
+2026-11-29,15h16,Connexion,MT5 connecté au serveur démo
+2026-11-29,15h19,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-11-30,11h58,Robot (re)lancé,DayTrader v1.13 actif
+2026-11-30,11h58,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-11-30,11h58,Rapport,☀ RAPPORT DU MATIN - 30/11 11h58 (Paris)
+2026-11-30,11h58,Connexion,MT5 connecté au serveur démo
+2026-11-30,12h32,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-01,16h58,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-01,16h58,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-01,16h58,Connexion,MT5 connecté au serveur démo
+2026-12-01,16h58,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-01,18h35,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-01,18h35,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-01,18h35,Connexion,MT5 connecté au serveur démo
+2026-12-01,22h05,Rapport,☾ RAPPORT DU SOIR - 01/12 22h05 (Paris)
+2026-12-02,01h02,MT5 fermé,PC éteint : MT5 s'est arrêté (le robot ne tourne plus jusqu'à la relance)
+2026-12-02,19h17,Connexion,MT5 connecté au serveur démo
+2026-12-02,19h17,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-03,12h21,Connexion,MT5 connecté au serveur démo
+2026-12-03,12h28,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-04,20h27,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-04,20h28,Connexion,MT5 connecté au serveur démo
+2026-12-04,20h28,Algo Trading,Algo Trading COUPÉ : le robot ne peut plus trader
+2026-12-04,20h28,Algo Trading,Algo Trading activé
+2026-12-04,22h00,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-06,15h51,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-06,15h51,Connexion,MT5 connecté au serveur démo
+2026-12-06,15h53,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-06,15h53,Connexion,MT5 connecté au serveur démo
+2026-12-06,17h11,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-06,19h57,Connexion,MT5 connecté au serveur démo
+2026-12-06,21h11,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-07,13h21,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-07,13h21,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-07,13h21,Connexion,MT5 connecté au serveur démo
+2026-12-07,13h23,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-08,16h27,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-08,16h27,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-08,16h27,Connexion,MT5 connecté au serveur démo
+2026-12-08,16h30,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-09,15h01,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-09,15h01,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-09,15h01,Connexion,MT5 connecté au serveur démo
+2026-12-09,15h02,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-10,10h10,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-10,10h10,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-10,10h10,Rapport,☀ RAPPORT DU MATIN - 10/12 10h10 (Paris)
+2026-12-10,10h10,Connexion,MT5 connecté au serveur démo
+2026-12-10,10h10,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-11,11h53,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-11,11h53,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-11,11h53,Rapport,☀ RAPPORT DU MATIN - 11/12 11h53 (Paris)
+2026-12-11,11h53,Connexion,MT5 connecté au serveur démo
+2026-12-11,11h53,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-14,12h28,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-14,12h28,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-14,12h28,Connexion,MT5 connecté au serveur démo
+2026-12-14,12h32,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-15,08h15,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-15,08h17,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-15,08h17,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-15,08h17,Connexion,MT5 connecté au serveur démo
+2026-12-15,08h45,Rapport,☀ RAPPORT DU MATIN - 15/12 08h45 (Paris)
+2026-12-15,09h35,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-16,11h26,Robot (re)lancé,DayTrader v1.13 actif
+2026-12-16,11h26,Coupe-circuit,Coupe-circuit actif : le robot ne prend plus aucun trade
+2026-12-16,11h26,Rapport,☀ RAPPORT DU MATIN - 16/12 11h26 (Paris)
+2026-12-16,11h26,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)
+2026-12-16,11h26,Connexion,MT5 connecté au serveur démo
+2026-12-16,13h11,MT5 fermé,MT5 a été fermé (le robot ne tourne plus jusqu'à la relance)

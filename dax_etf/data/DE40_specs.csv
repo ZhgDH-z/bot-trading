@@ -1,0 +1,26 @@
+champ,valeur
+symbole,DE40
+description,Germany 40 Index
+devise_profit,EUR
+digits,2
+point,0.01000000
+taille_contrat,1.0000
+tick_size,0.01000000
+tick_value,0.01000000
+volume_min,0.1000
+volume_pas,0.1000
+volume_max,250.0000
+spread_actuel_points,80
+stops_level_points,0
+swap_achat,-0.7000
+swap_vente,-1.1200
+swap_mode,3
+mode_trading,0
+marge_initiale,0.0000
+seance_dim,fermee
+seance_lun,00:02-02:15 02:16-22:59 
+seance_mar,00:02-02:15 02:16-22:59 
+seance_mer,00:02-02:15 02:16-22:59 
+seance_jeu,00:02-02:15 02:16-22:59 
+seance_ven,00:02-02:15 02:16-22:00 
+seance_sam,fermee

@@ -1,0 +1,263 @@
+<meta name="dash-one-writer">
+<style>
+.bl { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-variant-numeric: tabular-nums; }
+.bl-head { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.bl-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.bl-lede { margin: 0; color: var(--color-fg-muted); max-width: 68ch; line-height: 1.5; }
+.bl-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--cds-gap-md); }
+.bl-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+.bl-kicker { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .06em; }
+.bl-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2.4rem; line-height: 1.1; }
+.bl-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.bl-pos { color: var(--color-ok); }
+.bl-neg { color: var(--color-bad); }
+.bl-zero { color: var(--color-fg-muted); }
+.bl-sec { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-width: 0; }
+.bl-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.bl-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; max-width: 70ch; line-height: 1.45; }
+.bl-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.bl-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.bl-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.bl-chart { position: relative; min-height: 260px; }
+.bl-chart svg text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.bl-chart .domain, .bl-chart .tick line { stroke: var(--cds-chart-axis); }
+.bl-chart .bl-grid line { stroke: var(--cds-chart-grid); }
+.bl-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; }
+.bl-tip b { display: block; margin-bottom: 4px; }
+.bl-wrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.bl-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.bl-table th, .bl-table td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.bl-table th:first-child, .bl-table td:first-child { text-align: left; }
+.bl-table td.bl-txt, .bl-table th.bl-txt { text-align: left; white-space: normal; min-width: 14ch; }
+.bl-table thead th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); background: var(--color-panel); }
+.bl-table thead tr.bl-grp th { text-transform: uppercase; letter-spacing: .06em; border-bottom: none; padding-bottom: 0; }
+.bl-table tbody tr:last-child td { border-bottom: none; }
+.bl-table tr.bl-weekstart td { border-top: 2px solid var(--color-border-line); }
+.bl-table td.bl-muted { color: var(--color-fg-muted); }
+.bl-table .bl-sep { border-left: 1px solid var(--color-border-line); }
+</style>
+
+<div class="bl">
+  <header class="bl-head" id="entete">
+    <h1 class="bl-title">Bilans de la démo</h1>
+    <p class="bl-lede" data-read lang="fr">Depuis le mar. 03/11, la démo réelle a fait <b data-draw="demo-eur" data-source="totaux" data-field="eur" data-where="cle=demo">—</b> en <span data-draw="demo-n" data-source="totaux" data-field="trades" data-where="cle=demo">—</span> trades fermés. Sur la même période, le DAX fantôme aurait fait <b data-draw="dax-eur" data-source="totaux" data-field="eur" data-where="cle=dax">—</b> en <span data-draw="dax-n" data-source="totaux" data-field="trades" data-where="cle=dax">—</span> trades à 200 € chacun.</p>
+  </header>
+
+  <div class="bl-cards" id="totaux">
+    <div class="bl-card" id="carte-demo">
+      <span class="bl-kicker">Démo réelle (or et crypto)</span>
+      <span class="bl-big" data-draw="carte-demo-eur" data-source="totaux" data-field="eur" data-where="cle=demo">—</span>
+      <span class="bl-sub"><span data-draw="carte-demo-g" data-source="totaux" data-field="gagnants" data-where="cle=demo">—</span> gagnants, <span data-draw="carte-demo-p" data-source="totaux" data-field="perdants" data-where="cle=demo">—</span> perdants, en euros réels</span>
+    </div>
+    <div class="bl-card" id="carte-dax">
+      <span class="bl-kicker">DAX fantôme (200 € par trade)</span>
+      <span class="bl-big" data-draw="carte-dax-eur" data-source="totaux" data-field="eur" data-where="cle=dax">—</span>
+      <span class="bl-sub"><span data-draw="carte-dax-g" data-source="totaux" data-field="gagnants" data-where="cle=dax">—</span> gagnants, <span data-draw="carte-dax-p" data-source="totaux" data-field="perdants" data-where="cle=dax">—</span> perdants, si le broker acceptait le DAX</span>
+    </div>
+  </div>
+
+  <section class="bl-sec" id="graphique-jours">
+    <h2 class="bl-h2">Résultat de chaque jour</h2>
+    <div class="bl-legend"><span><i class="bl-sw" data-draw="sw-demo"></i>Démo réelle</span><span><i class="bl-sw" data-draw="sw-dax"></i>DAX fantôme à 200 €</span></div>
+    <div class="bl-chart" data-draw="chart" data-source="bilans"></div>
+  </section>
+
+  <section class="bl-sec" id="par-semaine">
+    <h2 class="bl-h2">Par semaine</h2>
+    <div class="bl-wrap">
+      <table class="bl-table" data-source="semaines" data-row-key="semaine">
+        <thead>
+          <tr class="bl-grp"><th></th><th colspan="4" class="bl-sep">Démo réelle</th><th colspan="4" class="bl-sep">DAX fantôme</th></tr>
+          <tr><th data-field="semaine">Semaine</th><th data-field="demo_trades" class="bl-sep">Trades</th><th data-field="demo_gagnants">Gagnants</th><th data-field="demo_perdants">Perdants</th><th data-field="demo_eur">Résultat</th><th data-field="dax_trades" class="bl-sep">Trades</th><th data-field="dax_gagnants">Gagnants</th><th data-field="dax_perdants">Perdants</th><th data-field="dax_eur200">Résultat</th></tr>
+        </thead>
+        <tbody data-draw="t-semaines"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="bl-sec" id="par-jour">
+    <h2 class="bl-h2">Bilan de chaque jour</h2>
+    <p class="bl-note">Un trade compte le jour où il se ferme, comme dans le bilan de 22h30. « À 100 € » ramène la démo à 100 € de risque par trade. La note dit si MetaTrader 5 a été fermé ou si un ordre a été refusé ce jour-là.</p>
+    <div class="bl-wrap">
+      <table class="bl-table" data-source="bilans" data-row-key="date">
+        <thead>
+          <tr class="bl-grp"><th></th><th colspan="5" class="bl-sep">Démo réelle</th><th colspan="4" class="bl-sep">DAX fantôme</th><th class="bl-sep"></th></tr>
+          <tr><th data-field="jour">Jour</th><th data-field="demo_trades" class="bl-sep">Trades</th><th data-field="demo_gagnants">Gagnants</th><th data-field="demo_perdants">Perdants</th><th data-field="demo_eur">Résultat</th><th data-field="demo_100">À 100 €</th><th data-field="dax_trades" class="bl-sep">Trades</th><th data-field="dax_gagnants">Gagnants</th><th data-field="dax_perdants">Perdants</th><th data-field="dax_eur200">Résultat</th><th data-field="note" class="bl-sep bl-txt">Note</th></tr>
+        </thead>
+        <tbody data-draw="t-jours"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="bl-sec" id="tous-les-trades">
+    <h2 class="bl-h2">Tous les trades</h2>
+    <p class="bl-note">Les trades de la démo réelle, avec leur résultat en euros, et ceux que le robot aurait pris sur le DAX, à 200 € de risque chacun. Les plus récents sont en haut.</p>
+    <div class="bl-wrap">
+      <table class="bl-table" data-source="trades" data-row-key="id">
+        <thead>
+          <tr><th data-field="source">Compte</th><th data-field="ligne" class="bl-txt">Ligne</th><th data-field="marche">Marché</th><th data-field="sens">Sens</th><th data-field="ouverture">Ouverture</th><th data-field="fermeture">Fermeture</th><th data-field="eur">Résultat</th></tr>
+        </thead>
+        <tbody data-draw="t-trades"></tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<script>
+window.blFmt = (() => {
+  const loc = d3.formatLocale({decimal: ',', thousands: ' ', grouping: [3], currency: ['', ' €']});
+  const f = loc.format(',.2f');
+  return {
+    eur: (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + f(Math.abs(v)) + ' €',
+    eur0: (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + loc.format(',.0f')(Math.abs(v)) + ' €',
+    int: loc.format(',d'),
+    cls: (v) => v > 0 ? 'bl-pos' : v < 0 ? 'bl-neg' : 'bl-zero',
+  };
+})();
+window.blNum = (v) => { const n = +v; return Number.isFinite(n) ? n : 0; };
+
+dash.calc('totaux', {
+  title: 'Totaux depuis le 03/11',
+  description: 'Somme des bilans quotidiens, pour la démo réelle et pour le DAX fantôme.',
+  inputs: ['bilans'],
+  fn: (bilans) => {
+    const s = (k) => d3.sum(bilans, (r) => +r[k] || 0);
+    return [
+      {cle: 'demo', trades: s('demo_trades'), gagnants: s('demo_gagnants'), perdants: s('demo_perdants'), eur: Math.round(s('demo_eur') * 100) / 100},
+      {cle: 'dax', trades: s('dax_trades'), gagnants: s('dax_gagnants'), perdants: s('dax_perdants'), eur: Math.round(s('dax_eur200') * 100) / 100},
+    ];
+  },
+});
+
+dash.calc('semaines', {
+  title: 'Bilans par semaine',
+  description: 'Bilans quotidiens additionnés par semaine (du lundi au vendredi).',
+  inputs: ['bilans'],
+  fn: (bilans) => {
+    const g = d3.groups(bilans, (r) => r.semaine);
+    return g.map(([semaine, rs]) => {
+      const s = (k) => Math.round(d3.sum(rs, (r) => +r[k] || 0) * 100) / 100;
+      return {semaine, demo_trades: s('demo_trades'), demo_gagnants: s('demo_gagnants'), demo_perdants: s('demo_perdants'), demo_eur: s('demo_eur'),
+              dax_trades: s('dax_trades'), dax_gagnants: s('dax_gagnants'), dax_perdants: s('dax_perdants'), dax_eur200: s('dax_eur200')};
+    });
+  },
+});
+</script>
+
+<script>
+(() => {
+  const F = window.blFmt;
+  const tot = (cle) => { const t = dash.data('totaux'); return t.status === 'ok' && Array.isArray(t.data) ? t.data.find((r) => r.cle === cle) : null; };
+  const money = (cle, el) => { const r = tot(cle); el.className = r ? F.cls(r.eur) : ''; el.textContent = r ? F.eur(r.eur) : '—'; };
+  const count = (cle, k, el) => { const r = tot(cle); el.textContent = r ? F.int(r[k]) : '—'; };
+  dash.draw('demo-eur', (el) => money('demo', el));
+  dash.draw('dax-eur', (el) => money('dax', el));
+  dash.draw('carte-demo-eur', (el) => money('demo', el));
+  dash.draw('carte-dax-eur', (el) => money('dax', el));
+  dash.draw('demo-n', (el) => count('demo', 'trades', el));
+  dash.draw('dax-n', (el) => count('dax', 'trades', el));
+  dash.draw('carte-demo-g', (el) => count('demo', 'gagnants', el));
+  dash.draw('carte-demo-p', (el) => count('demo', 'perdants', el));
+  dash.draw('carte-dax-g', (el) => count('dax', 'gagnants', el));
+  dash.draw('carte-dax-p', (el) => count('dax', 'perdants', el));
+  dash.draw('sw-demo', (el) => { el.style.background = dash.colors[0]; });
+  dash.draw('sw-dax', (el) => { el.style.background = dash.colors[1]; });
+})();
+</script>
+
+<script>
+(() => {
+  const F = window.blFmt, N = window.blNum;
+  const td = (tr, text, cls) => { const c = tr.append('td').text(text); if (cls) c.attr('class', cls); return c; };
+  const eurCell = (tr, v, extra) => td(tr, v === 0 ? '0' : F.eur(v), (v === 0 ? 'bl-zero' : F.cls(v)) + (extra ? ' ' + extra : ''));
+  const cnt = (tr, v, extra) => td(tr, F.int(v), (v === 0 ? 'bl-muted' : '') + (extra ? ' ' + extra : ''));
+
+  dash.draw('t-semaines', (tb) => {
+    const d = dash.data('semaines'); const sel = d3.select(tb); sel.selectAll('*').remove();
+    if (d.status !== 'ok' || !Array.isArray(d.data)) return;
+    for (const r of d.data) {
+      const tr = sel.append('tr');
+      td(tr, r.semaine.replace('Semaine du ', ''));
+      cnt(tr, r.demo_trades, 'bl-sep'); cnt(tr, r.demo_gagnants); cnt(tr, r.demo_perdants); eurCell(tr, r.demo_eur);
+      cnt(tr, r.dax_trades, 'bl-sep'); cnt(tr, r.dax_gagnants); cnt(tr, r.dax_perdants); eurCell(tr, r.dax_eur200);
+    }
+  });
+
+  dash.draw('t-jours', (tb) => {
+    const d = dash.data('bilans'); const sel = d3.select(tb); sel.selectAll('*').remove();
+    if (d.status !== 'ok') return;
+    let prev = null;
+    for (const r of d.data) {
+      const tr = sel.append('tr');
+      if (prev !== null && r.semaine !== prev) tr.attr('class', 'bl-weekstart');
+      prev = r.semaine;
+      td(tr, r.jour);
+      cnt(tr, N(r.demo_trades), 'bl-sep'); cnt(tr, N(r.demo_gagnants)); cnt(tr, N(r.demo_perdants)); eurCell(tr, N(r.demo_eur)); eurCell(tr, N(r.demo_100));
+      cnt(tr, N(r.dax_trades), 'bl-sep'); cnt(tr, N(r.dax_gagnants)); cnt(tr, N(r.dax_perdants)); eurCell(tr, N(r.dax_eur200));
+      const extra = N(r.demo_en_cours) > 0 ? (r.note ? r.note + ' · ' : '') + N(r.demo_en_cours) + ' trade(s) encore ouvert(s)' : (r.note || '');
+      td(tr, extra, 'bl-sep bl-txt bl-muted');
+    }
+  });
+
+  dash.draw('t-trades', (tb) => {
+    const d = dash.data('trades'); const sel = d3.select(tb); sel.selectAll('*').remove();
+    if (d.status !== 'ok') return;
+    for (const r of d.data) {
+      const tr = sel.append('tr').attr('data-key', r.id);
+      td(tr, r.source); td(tr, r.ligne, 'bl-txt'); td(tr, r.marche); td(tr, r.sens); td(tr, r.ouverture); td(tr, r.fermeture);
+      if (r.eur === null || r.eur === '' || r.eur === undefined) td(tr, 'en cours', 'bl-muted'); else eurCell(tr, N(r.eur));
+    }
+  });
+})();
+</script>
+
+<script>
+dash.draw('chart', {
+  mount: (el) => {
+    const tip = document.createElement('div'); tip.className = 'bl-tip'; tip.hidden = true;
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', 'Résultat en euros de chaque jour, démo réelle et DAX fantôme à 200 € par trade');
+    el.appendChild(tip);
+    return {svg, tip};
+  },
+  update: (el, made) => {
+    const F = window.blFmt, N = window.blNum;
+    const d = dash.data('bilans'); const {svg, tip} = made;
+    svg.selectAll('*').remove();
+    if (d.status === 'error') { svg.attr('width', '100%').attr('height', 40).append('text').attr('x', 0).attr('y', 20).text('Échec du chargement'); return; }
+    if (d.status !== 'ok' || !d.data.length) return;
+    const rows = d.data.map((r) => ({jour: r.jour, demo: N(r.demo_eur), dax: N(r.dax_eur200), dn: N(r.demo_trades), xn: N(r.dax_trades)}));
+    const W = Math.max(280, el.clientWidth), H = 260, keys = ['demo', 'dax'], cols = [dash.colors[0], dash.colors[1]];
+    const ext = d3.extent(rows.flatMap((r) => [r.demo, r.dax, 0]));
+    const y = d3.scaleLinear().domain(ext).nice(5);
+    svg.attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
+    const yAxis = d3.axisLeft(y).ticks(5).tickFormat((v) => F.eur0(v));
+    const probe = svg.append('g').call(yAxis); let ml = 0;
+    probe.selectAll('text').each(function () { ml = Math.max(ml, this.getComputedTextLength()); }); probe.remove();
+    const m = {t: 8, r: 8, b: 26, l: Math.ceil(ml) + 14};
+    y.range([H - m.b, m.t]);
+    const x = d3.scaleBand().domain(rows.map((r) => r.jour)).range([m.l, W - m.r]).paddingInner(0.25).paddingOuter(0.1);
+    const x1 = d3.scaleBand().domain(keys).range([0, x.bandwidth()]).padding(0.08);
+    svg.append('g').attr('class', 'bl-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat('')).call((g) => g.select('.domain').remove());
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(yAxis).call((g) => g.select('.domain').remove());
+    const every = Math.max(1, Math.ceil(rows.length * 44 / (W - m.l - m.r)));
+    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(rows.map((r) => r.jour).filter((_, i) => i % every === 0)).tickFormat((v) => v.split(' ')[1]).tickSizeOuter(0));
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x(r.jour)},0)`);
+    g.selectAll('rect').data((r) => keys.map((k, i) => ({k, v: r[k], c: cols[i]}))).join('rect')
+      .attr('x', (b) => x1(b.k)).attr('width', x1.bandwidth())
+      .attr('y', (b) => y(Math.max(0, b.v))).attr('height', (b) => Math.max(b.v === 0 ? 0 : 1, Math.abs(y(b.v) - y(0))))
+      .attr('rx', 2).style('fill', (b) => b.c);
+    g.append('rect').attr('x', 0).attr('width', x.bandwidth()).attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
+      .on('pointerenter pointermove', (ev, r) => {
+        tip.hidden = false;
+        tip.replaceChildren();
+        const b = document.createElement('b'); b.textContent = r.jour; tip.appendChild(b);
+        const line = (lab, v, n) => { const s = document.createElement('div'); s.textContent = `${lab} : ${F.eur(v)} (${n} trade${n > 1 ? 's' : ''})`; tip.appendChild(s); };
+        line('Démo réelle', r.demo, r.dn); line('DAX fantôme', r.dax, r.xn);
+        const [px, py] = d3.pointer(ev, el); const tw = tip.offsetWidth;
+        tip.style.left = Math.min(Math.max(0, px + 12), el.clientWidth - tw) + 'px'; tip.style.top = Math.max(0, py - 40) + 'px';
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+  },
+});
+</script>

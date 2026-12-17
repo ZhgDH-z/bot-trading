@@ -1,0 +1,32 @@
+date,jour,semaine,demo_trades,demo_gagnants,demo_perdants,demo_eur,demo_100,demo_en_cours,dax_trades,dax_gagnants,dax_perdants,dax_eur200,note
+2026-11-03,mar. 03/11,Semaine du lun. 02/11,0,0,0,0.0,0.0,0,2,1,1,47.01,"1 ordre(s) refusé(s), MT5 fermé 3 fois"
+2026-11-04,mer. 04/11,Semaine du lun. 02/11,0,0,0,0.0,0.0,0,0,0,0,0.0,MT5 fermé 1 fois
+2026-11-05,jeu. 05/11,Semaine du lun. 02/11,0,0,0,0.0,0.0,0,2,1,1,184.78,MT5 fermé 1 fois
+2026-11-06,ven. 06/11,Semaine du lun. 02/11,0,0,0,0.0,0.0,0,0,0,0,0.0,MT5 fermé 3 fois
+2026-11-09,lun. 09/11,Semaine du lun. 09/11,0,0,0,0.0,0.0,0,1,1,0,1032.97,MT5 fermé 1 fois
+2026-11-10,mar. 10/11,Semaine du lun. 09/11,0,0,0,0.0,0.0,0,2,1,1,-88.99,MT5 fermé 1 fois
+2026-11-11,mer. 11/11,Semaine du lun. 09/11,1,1,0,89.58,46.0,0,2,0,2,-400.0,MT5 fermé 1 fois
+2026-11-12,jeu. 12/11,Semaine du lun. 09/11,0,0,0,0.0,0.0,0,1,0,1,-200.0,MT5 fermé 1 fois
+2026-11-13,ven. 13/11,Semaine du lun. 09/11,0,0,0,0.0,0.0,0,1,0,1,-200.0,MT5 fermé 3 fois
+2026-11-16,lun. 16/11,Semaine du lun. 16/11,0,0,0,0.0,0.0,0,0,0,0,0.0,MT5 fermé 1 fois
+2026-11-17,mar. 17/11,Semaine du lun. 16/11,0,0,0,0.0,0.0,0,0,0,0,0.0,MT5 fermé 3 fois
+2026-11-18,mer. 18/11,Semaine du lun. 16/11,5,3,2,144.97,68.0,0,0,0,0,0.0,2 ordre(s) refusé(s)
+2026-11-19,jeu. 19/11,Semaine du lun. 16/11,4,2,2,143.99,165.0,0,1,1,0,901.91,"1 ordre(s) refusé(s), MT5 fermé 1 fois"
+2026-11-20,ven. 20/11,Semaine du lun. 16/11,0,0,0,0.0,0.0,0,1,1,0,808.86,"1 ordre(s) refusé(s), MT5 fermé 1 fois"
+2026-11-23,lun. 23/11,Semaine du lun. 23/11,5,0,5,-1180.15,-483.19,0,0,0,0,0.0,6 ordre(s) refusé(s)
+2026-11-24,mar. 24/11,Semaine du lun. 23/11,0,0,0,0.0,0.0,0,2,1,1,939.59,MT5 fermé 2 fois
+2026-11-25,mer. 25/11,Semaine du lun. 23/11,1,0,1,-121.14,-99.6,0,0,0,0,0.0,MT5 fermé 1 fois
+2026-11-26,jeu. 26/11,Semaine du lun. 23/11,1,1,0,542.64,124.98,0,2,0,2,-400.0,RAS
+2026-11-27,ven. 27/11,Semaine du lun. 23/11,0,0,0,0.0,0.0,0,2,0,2,-252.02,MT5 fermé 2 fois
+2026-11-30,lun. 30/11,Semaine du lun. 30/11,0,0,0,0.0,0.0,0,1,1,0,845.77,MT5 fermé 1 fois
+2026-12-01,mar. 01/12,Semaine du lun. 30/11,0,0,0,0.0,0.0,0,2,0,2,-400.0,MT5 fermé 1 fois
+2026-12-02,mer. 02/12,Semaine du lun. 30/11,0,0,0,0.0,0.0,0,1,0,1,-200.0,MT5 fermé 2 fois
+2026-12-03,jeu. 03/12,Semaine du lun. 30/11,0,0,0,0.0,0.0,0,2,0,2,-302.22,MT5 fermé 1 fois
+2026-12-04,ven. 04/12,Semaine du lun. 30/11,0,0,0,0.0,0.0,0,1,1,0,76.54,MT5 fermé 2 fois
+2026-12-07,lun. 07/12,Semaine du lun. 07/12,0,0,0,0.0,0.0,0,0,0,0,0.0,MT5 fermé 1 fois
+2026-12-08,mar. 08/12,Semaine du lun. 07/12,0,0,0,0.0,0.0,0,2,1,1,364.08,MT5 fermé 1 fois
+2026-12-09,mer. 09/12,Semaine du lun. 07/12,0,0,0,0.0,0.0,0,1,0,1,-200.0,MT5 fermé 1 fois
+2026-12-10,jeu. 10/12,Semaine du lun. 07/12,0,0,0,0.0,0.0,0,1,0,1,-200.0,MT5 fermé 1 fois
+2026-12-11,ven. 11/12,Semaine du lun. 07/12,0,0,0,0.0,0.0,0,1,1,0,303.75,MT5 fermé 1 fois
+2026-12-14,lun. 14/12,Semaine du lun. 14/12,0,0,0,0.0,0.0,0,2,0,2,-400.0,MT5 fermé 1 fois
+2026-12-15,mar. 15/12,Semaine du lun. 14/12,0,0,0,0.0,0.0,0,2,2,0,650.83,MT5 fermé 2 fois
