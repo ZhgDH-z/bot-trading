@@ -1,0 +1,130 @@
+symbole,chemin,description,mode_trading
+NETH25,Indexes\NETH25,Netherlands 25 Index,0
+AETH,Nasdaq\ETF\AETH,Bitwise Funds Trust Bitwise Ethereum Strategy ETF,4
+ARKA,Nasdaq\ETF\ARKA,EA Series Trust ARK 21Shares Active Bitcoin Futures Strategy ET,4
+ARKB,Nasdaq\ETF\ARKB,ARK 21Shares Bitcoin ETF Common Shares of Beneficial Interests,4
+BETE,Nasdaq\ETF\BETE,ProShares Trust ProShares Bitcoin & Ether Equal Weight Strategy,4
+BETH,Nasdaq\ETF\BETH,ProShares Trust ProShares Bitcoin & Ether Market Cap Weight Str,4
+BITB,Nasdaq\ETF\BITB,Bitwise Bitcoin ETF Common Shares of Beneficial Interest,4
+BITC,Nasdaq\ETF\BITC,Bitwise Funds Trust Bitwise Bitcoin Strategy Optimum Roll ETF,4
+BITI,Nasdaq\ETF\BITI,ProShares Trust ProShares Short Bitcoin Strategy ETF,4
+BITO,Nasdaq\ETF\BITO,ProShares Bitcoin Strategy ETF,4
+BITQ,Nasdaq\ETF\BITQ,Bitwise Crypto Industry Innovators ETF,4
+BITS,Nasdaq\ETF\BITS,Global X Blockchain & Bitcoin Strategy ETF,4
+BITU,Nasdaq\ETF\BITU,ProShares Ultra Bitcoin ETF,4
+BITX,Nasdaq\ETF\BITX,Volatility Shares Trust 2x Bitcoin Strategy ETF,4
+BRRR,Nasdaq\ETF\BRRR,Valkyrie Bitcoin Fund,4
+BTC,Nasdaq\ETF\BTC,Grayscale Bitcoin Mini Trust (BTC),4
+BTCL,Nasdaq\ETF\BTCL,World Funds Trust - T-Rex 2x Long Bitcoin Daily Target ETF,4
+BTCO,Nasdaq\ETF\BTCO,Invesco Galaxy Bitcoin ETF Common Shares of Beneficial Interest,4
+BTCW,Nasdaq\ETF\BTCW,WisdomTree Bitcoin Fund of Beneficial Interest,4
+BTCZ,Nasdaq\ETF\BTCZ,World Funds Trust - T-Rex 2x Inverse Bitcoin Daily Target ETF,4
+CRPT,Nasdaq\ETF\CRPT,First Trust SkyBridge Crypto Industry and Digital Economy ETF,4
+ETH,Nasdaq\ETF\ETH,Grayscale Ethereum Mini Trust (ETH),4
+ETHD,Nasdaq\ETF\ETHD,ProShares UltraShort Ether ETF,4
+ETHE,Nasdaq\ETF\ETHE,GRAYSCALE ETHEREUM TR ETH,4
+ETHT,Nasdaq\ETF\ETHT,ProShares Ultra Ether ETF,4
+ETHU,Nasdaq\ETF\ETHU,Ether Strategy ETF,4
+ETHW,Nasdaq\ETF\ETHW,Bitwise Ethereum ETF,4
+EWN,Nasdaq\ETF\EWN,iShares MSCI Netherlands Index Fund,4
+FBTC,Nasdaq\ETF\FBTC,Fidelity Wise Origin Bitcoin Fund of Beneficial Interest,4
+FDIG,Nasdaq\ETF\FDIG,Fidelity Crypto Industry and Digital Payments ETF,4
+FETH,Nasdaq\ETF\FETH,Fidelity Ethereum Fund,4
+GBTC,Nasdaq\ETF\GBTC,Grayscale Bitcoin Trust (BTC) Common Units of fractional undivi,4
+HODL,Nasdaq\ETF\HODL,VanEck Bitcoin Trust of Beneficial Interest,4
+IBIT,Nasdaq\ETF\IBIT,iShares Bitcoin Trust,4
+MAXI,Nasdaq\ETF\MAXI,Simplify Bitcoin Strategy PLUS Income ETF,4
+BTCS,Nasdaq\Stock\BTCS,BTCS Inc,4
+BTCT,Nasdaq\Stock\BTCT,BTC Digital Ltd,4
+BTM,Nasdaq\Stock\BTM,Bitcoin Depot Inc - Class A,4
+ETD,Nasdaq\Stock\ETD,Ethan Allen Interiors Inc,4
+LYB,Nasdaq\Stock\LYB,LyondellBasell Industries NV Class A (Netherlands),4
+MEI,Nasdaq\Stock\MEI,Methode Electronics Inc,4
+MEOH,Nasdaq\Stock\MEOH,Methanex Corporation,4
+NCI,Nasdaq\Stock\NCI,Nasdaq Crypto Index,4
+SETH,Nasdaq\ETF\SETH,ProShares Trust ProShares Short Ether Strategy ETF,4
+STCE,Nasdaq\ETF\STCE,Schwab Strategic Trust Schwab Crypto Thematic ETF,4
+YBTC,Nasdaq\ETF\YBTC,Roundhill ETF Trust Roundhill Bitcoin Covered Call Strategy ETF,4
+WETH,Nasdaq\Stock\WETH,Wetouch Technology Inc,4
+BTGD,Nasdaq\ETF\BTGD,STKd 100% Bitcoin & 100% Gold ETF,4
+BTCI,Nasdaq\ETF\BTCI,Neos ETF Trust - Neos Bitcoin High Income ETF,4
+HBTC,Nasdaq\ETF\HBTC,Harbourton Capital Group,4
+BPI,Nasdaq\ETF\BPI,Grayscale Bitcoin Premium Income ETF,4
+BTCC,Nasdaq\ETF\BTCC,Grayscale Bitcoin Covered Call ETF,4
+BFAP,Nasdaq\ETF\BFAP,FT Vest Bitcoin Strategy Floor15 ETF April,4
+BAGY,Nasdaq\ETF\BAGY,Amplify Bitcoin Max Income Covered Call ETF,4
+BCOR,Nasdaq\ETF\BCOR,Grayscale Bitcoin Adopters ETF,4
+XBTY,Nasdaq\ETF\XBTY,GraniteShares YieldBOOST Bitcoin ETF,4
+BCCC,Nasdaq\ETF\BCCC,Global X Bitcoin Covered Call ETF,4
+WTIB,Nasdaq\ETF\WTIB,USCF Oil Plus Bitcoin Strategy Fund,4
+ISSB,Nasdaq\ETF\ISSB,IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF,4
+LIFE,Nasdaq\Stock\LIFE,Ethos Technologies Inc - Class A,4
+EEE,Nasdaq\ETF\EEE,CYBER HORNET S&P 500 and Ethereum 75/25 Strategy ETF,4
+ISBG,Nasdaq\ETF\ISBG,IncomeSTKd 1x Bitcoin & 1x Gold Premium ETF,4
+BLOX,Nasdaq\ETF\BLOX,Nicholas Crypto Income ETF,4
+EHY,Nasdaq\ETF\EHY,Amplify Ethereum Max Income Covered Call ETF,4
+AIXC,Nasdaq\Stock\AIXC,AIxCrypto Holdings Inc,4
+KRYP,Nasdaq\ETF\KRYP,ProShares CoinDesk 20 Crypto ETF,4
+CBOL,Nasdaq\ETF\CBOL,Calamos Laddered Bitcoin Structured Alt Protection ETF,4
+XBCI,Nasdaq\ETF\XBCI,NEOS Boosted Bitcoin High Income ETF,4
+CBOO,Nasdaq\ETF\CBOO,Calamos Bitcoin Structured Alt Protection ETF - October,4
+CBOY,Nasdaq\ETF\CBOY,Calamos Bitcoin Structured Alt Protection ETF - July,4
+OBTC,Nasdaq\Other\OBTC,Osprey Bitcoin Trust,0
+NEHI,Nasdaq\ETF\NEHI,NEOS Ethereum High Income ETF,4
+ETTY,Nasdaq\ETF\ETTY,Amplify Ethereum 3% Monthly Option Income ETF,4
+BFJA,Nasdaq\ETF\BFJA,FT Vest Bitcoin Strategy Floor15 ETF - January,4
+ETCO,Nasdaq\ETF\ETCO,Grayscale Ethereum Covered Call ETF,4
+BFJL,Nasdaq\ETF\BFJL,FT Vest Bitcoin Strategy Floor15 ETF July,4
+BIXIU,Nasdaq\Other\BIXIU,Bitcoin Infrastructure Acquisition Corp Ltd - Units,0
+BIXIW,Nasdaq\Warrant\BIXIW,Bitcoin Infrastructure Acquisition Corp Ltd - Warrants,0
+CBTY,Nasdaq\ETF\CBTY,Calamos Bitcoin 80 Series Structured Alt Protection ETF - July,4
+CBTL,Nasdaq\ETF\CBTL,Calamos Laddered Bitcoin 80 Series Structured Alt Protection ET,4
+CBTO,Nasdaq\ETF\CBTO,Calamos Bitcoin 80 Series Structured Alt Protection ETF - Octob,4
+BDCI,Nasdaq\Stock\BDCI,BTC Development Corp - Class A,4
+ETHA,Nasdaq\Other\ETHA,iShares Ethereum Trust ETF,0
+BIXI,Nasdaq\Stock\BIXI,Bitcoin Infrastructure Acquisition Corp Ltd - Class A,4
+BBB,Nasdaq\ETF\BBB,CYBER HORNET S&P 500 and Bitcoin 75/25 Strategy ETF,4
+ABTC,Nasdaq\Stock\ABTC,American Bitcoin Corp - Class A,4
+TXBC,Nasdaq\ETF\TXBC,21Shares FTSE Crypto 10 ex-BTC Index ETF,4
+RSSX,Nasdaq\ETF\RSSX,Return Stacked U.S. Stocks & Gold/Bitcoin ETF,4
+BFOC,Nasdaq\ETF\BFOC,FT Vest Bitcoin Strategy Floor15 ETF - October,4
+BDCIU,Nasdaq\Other\BDCIU,BTC Development Corp - Unit,0
+BDCIW,Nasdaq\Warrant\BDCIW,BTC Development Corp - Warrant,0
+TTOP,Nasdaq\ETF\TTOP,21Shares FTSE Crypto 10 Index ETF,4
+NCIQ,Nasdaq\Other\NCIQ,Hashdex Nasdaq CME Crypto Index ETF,0
+CBXY,Nasdaq\ETF\CBXY,Calamos Bitcoin 90 Series Structured Alt Protection ETF - July,4
+TETH,Nasdaq\ETF\TETH,21Shares Ethereum ETF,4
+CBXL,Nasdaq\ETF\CBXL,Calamos Laddered Bitcoin 90 Series Structured Alt Protection ET,4
+CBXO,Nasdaq\ETF\CBXO,Calamos Bitcoin 90 Series Structured Alt Protection ETF - Octob,4
+GDLC,Nasdaq\ETF\GDLC,Grayscale CoinDesk Crypto 5 ETF,4
+CBOJ,Nasdaq\ETF\CBOJ,Calamos Bitcoin Structured Alt Protection ETF - January,4
+CBTA,Nasdaq\ETF\CBTA,Calamos Bitcoin 80 Series Structured Alt Protection ETF - April,4
+AEMD,Nasdaq\Stock\AEMD,Aethlon Medical Inc,4
+SPBC,Nasdaq\ETF\SPBC,Simplify US Equity PLUS Bitcoin Strategy ETF,4
+YBIT,Nasdaq\ETF\YBIT,YieldMax Bitcoin Option Income Strategy ETF,4
+CEPI,Nasdaq\ETF\CEPI,REX Crypto Equity Premium Income ETF,4
+QBF,Nasdaq\ETF\QBF,Innovator Uncapped Bitcoin 20 Floor ETF - Quarterly,4
+QETH,Nasdaq\ETF\QETH,Invesco Galaxy Ethereum ETF,4
+LFGY,Nasdaq\ETF\LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,4
+CBTJ,Nasdaq\ETF\CBTJ,Calamos Bitcoin 80 Series Structured Alt Protection ETF - Janua,4
+ATHR,Nasdaq\Stock\ATHR,Aether Holdings Inc,4
+WGMI,Nasdaq\ETF\WGMI,CoinShares Bitcoin Mining ETF,4
+DFII,Nasdaq\ETF\DFII,FT Vest Bitcoin Strategy & Target Income ETF,4
+YETH,Nasdaq\ETF\YETH,Roundhill Ether Covered Call Strategy ETF,4
+SATO,Nasdaq\ETF\SATO,Invesco Alerian Galaxy Crypto Economy ETF,4
+EETH,Nasdaq\ETF\EETH,ProShares Ether ETF,4
+SBIT,Nasdaq\ETF\SBIT,ProShares UltraShort Bitcoin ETF,4
+OWNB,Nasdaq\ETF\OWNB,Bitwise Bitcoin Standard Corporations ETF,4
+BITY,Nasdaq\ETF\BITY,Amplify Bitcoin 2% Monthly Option Income ETF,4
+CBXA,Nasdaq\ETF\CBXA,Calamos Bitcoin 90 Series Structured Alt Protection ETF - April,4
+CBOA,Nasdaq\ETF\CBOA,Calamos Bitcoin Structured Alt Protection ETF - April,4
+ETHO,Nasdaq\ETF\ETHO,Amplify Etho Climate Leadership U.S. ETF,4
+ETU,Nasdaq\ETF\ETU,T-Rex 2X Long Ether Daily Target ETF,4
+BEGS,Nasdaq\ETF\BEGS,Rareview 2x Bull Cryptocurrency & Precious Metals ETF,4
+EZPZ,Nasdaq\ETF\EZPZ,Franklin Crypto Index ETF,4
+CBXJ,Nasdaq\ETF\CBXJ,Calamos Bitcoin 90 Series Structured Alt Protection ETF - Janua,4
+EZET,Nasdaq\ETF\EZET,Franklin Ethereum ETF Franklin Ethereum ETF,4
+ETHV,Nasdaq\ETF\ETHV,VanEck Ethereum ETF VanEck Ethereum ETF,4
+BTCU,Nasdaq\ETF\BTCU,,4
+BTCK,Nasdaq\ETF\BTCK,,4
+total_symboles_serveur,12202

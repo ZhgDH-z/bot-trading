@@ -1,0 +1,5 @@
+position;fermeture_paris;sortie;resultat;raison_sortie;duree_min;ouverture_paris;symbole;strategie;sens;lots;entree;stop;objectif;risque;magic;raison_entree
+11500973262;2026-11-23 00:00;3619.14;-92.08;stop touche a la reouverture de l'or, pendant que le PC etait eteint (position gardee le week-end, PC eteint le 20/11 a 20h10) - heure exacte inconnue, avant 9h45;;;;;;;;;;;;
+11515821476;2026-11-23 00:00;3574.78;-165.85;stop touche a la reouverture de l'or, pendant que le PC etait eteint (position gardee le week-end, PC eteint le 20/11 a 20h10) - heure exacte inconnue, avant 9h45;;;;;;;;;;;;
+11580667136;2026-11-25 21:22;3577.03;-121.14;stop touche pendant que MT5 etait ferme (PC eteint le 25/11 a 14h12);517;;;;;;;;;;;
+11563487876;2026-11-26 11:35;3557.67;542.64;objectif atteint pendant que MT5 etait ferme;481;2026-11-26 03:34;XAUUSD;ORIB;vente;0.16;3594.89;3624.67;3557.67;434.17;26111301;ordre limite pose le 24/11 a 16h45 (cassure baissiere de l'Initial Balance 3632.11-3582.48), jamais annule car PC eteint a 20h39, execute la nuit du 26/11 a 3h34

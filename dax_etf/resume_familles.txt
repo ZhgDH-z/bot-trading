@@ -1,0 +1,12 @@
+EWG ORB_US     trades= 2624 G= 1239 P= 1385 sans_couts=    1998 net=  -24032 | avant2025= -24353 2025-26=    321 derniere_annee=   309 (242 trades) p=0.31
+EWG CANAL      trades=  969 G=  442 P=  527 sans_couts=     916 net=   -4527 | avant2025=  -3632 2025-26=   -895 derniere_annee=  -788 (92 trades) p=0.33
+EWG SUPERTREND trades=  784 G=  311 P=  473 sans_couts=    4928 net=   -6720 | avant2025=  -6778 2025-26=     58 derniere_annee=    35 (80 trades) p=0.07
+EWG ELAN       trades= 2623 G= 1189 P= 1434 sans_couts=    4728 net=  -12158 | avant2025= -10859 2025-26=  -1299 derniere_annee= -1392 (248 trades) p=0.07
+EWG GAO        trades= 2456 G=  911 P= 1545 sans_couts=    1661 net=  -14092 | avant2025= -12933 2025-26=  -1159 derniere_annee=  -932 (219 trades) p=0.13
+EWG BOLLINGER  trades= 1081 G=  414 P=  667 sans_couts=   -1472 net=  -15869 | avant2025= -13297 2025-26=  -2572 derniere_annee= -1204 (103 trades) p=0.63
+DAX ORB_US     trades=  439 G=  156 P=  283 sans_couts=    -260 net=  -13144 | avant2025=   -324 2025-26= -12819 derniere_annee= -6380 (110 trades) p=0.56
+DAX CANAL      trades=  603 G=  231 P=  372 sans_couts=    -815 net=  -10118 | avant2025=  -3703 2025-26=  -6415 derniere_annee= -3909 (73 trades) p=0.67
+DAX SUPERTREND trades=  559 G=  203 P=  356 sans_couts=   -1447 net=  -12922 | avant2025=  -4558 2025-26=  -8363 derniere_annee= -6100 (84 trades) p=0.71
+DAX ELAN       trades= 1012 G=  357 P=  655 sans_couts=   -2079 net=  -22406 | avant2025=  -8747 2025-26= -13660 derniere_annee= -8522 (172 trades) p=0.81
+DAX GAO        trades=  271 G=   42 P=  229 sans_couts=    -198 net=   -9012 | avant2025=   -853 2025-26=  -8158 derniere_annee= -3690 (70 trades) p=0.63
+DAX BOLLINGER  trades=  395 G=  142 P=  253 sans_couts=    -525 net=   -9735 | avant2025=  -2925 2025-26=  -6810 derniere_annee= -2212 (71 trades) p=0.59

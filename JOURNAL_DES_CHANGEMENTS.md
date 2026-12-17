@@ -6,7 +6,7 @@ Tous les résultats sont à 100 € de risque par trade, achat comme vente, en h
 Journal semaine par semaine : https://claude.ai/artifact/Uko76BPScEdCUGMhJoGHo9
 
 ## Ce qui tourne en démo (ne pas modifier)
-- Depuis le 03/11/2026 à 16h17 (Paris) : DayTrader_MT5 **v1.08** sur le graphique DE40 (magics 26110800 à 26110804, protections persistantes au redémarrage) + TradeNotifier sur EURUSD H1, compte démo XXXXXXXX (masqué). Passage confirmé (voir l'entrée du 03/11 à 16h17 en bas). Avant : v1.07 du 03/11 15h07 à 16h17.
+- Depuis le 03/11/2026 à 16h33 (Paris) : DayTrader_MT5 **v1.09** sur le graphique DE40 (magics 26110900 à 26110904 : protections persistantes + or fermé à 22h45 serveur) + TradeNotifier sur EURUSD H1, compte démo XXXXXXXX (masqué). Avant : v1.08 de 16h17 à 16h33, v1.07 de 15h07 à 16h17.
 - 5 lignes : DAX 1re bougie (DAX1B), DAX supertrend (DAXST), or Initial Balance (ORIB), or tendance (ORTEND), or cassure de canal 200 bougies (ORBREAK), plus le filtre de tendance 20 jours. Mises : 200 € à l'achat et à la vente, perte max 600 €/jour, coupe-circuit −20 %.
 - Copie de référence : sans_yen/DayTrader_MT5_v107.mq5 et sans_yen/deploy107/.
 - Historique : v1.01 du 02/11 21h40 au 03/11 2h47, puis v1.06 du 03/11 2h47 au 03/11 15h07.
@@ -252,9 +252,117 @@ Pour chaque ligne : P (2023 → 02/11/2025) et L (dernière année), en R ; frai
 - Fichiers : sans_yen/deploy109/ (robot, PasseV109 qui refuse s'il reste un trade des magics 2611(03|06|07|08)xx, modèle). Le suivi démo compte les magics 261109xx.
 - NON compilée, NON déployée, NON poussée : attend le oui d'aurele.
 
-## 03/11/2026 vers 16h35 (Paris) : apports de Melvin (branche `ameliorations`, commit 8b4323a), avec l'accord d'aurele
-Aucun changement de robot. Revue : sécurité OK (pas de tâche .vscode, script d'installation, téléchargement ni WebRequest).
-- Repris : `suivi_demo/demo_vs_test.py` (démo contre backtest, semaine par semaine et ligne par ligne, testé sur un faux journal de 63 trades), `robuste/ecart_horaire.py` (heures serveur et heure d'été, relancé : mêmes résultats), correction du README : le serveur suit l'heure d'été européenne, le DAX est bien calé, ce sont les heures de New York qui glissent.
-- Non repris : son `DayTrader_MT5_v108.mq5`. Il partait de la v1.07 avec les mêmes magics que la v1.08 de main ; ses deux correctifs (protections sauvegardées, or fermé avant 23h00) sont déjà dans la v1.08 et la v1.09. Ne pas fusionner la branche `ameliorations` telle quelle : elle écraserait la v1.08.
-- Test indépendant du bug de l'or (estimation, 174 trades or v1.07 sortis en fin de journée depuis le 30/03/2026, 100 €/trade) : fermés avant 23h00 +4 471 € (107 G / 66 P), gardés la nuit +4 558 € (107 G / 65 P). Écart +87 € en 7 mois, pire nuit −124 € (week-end). La nuit ne rapporte rien de prouvé : le correctif v1.09 est juste.
-- Règle proposée par Melvin, à valider par aurele : ne plus changer la stratégie de la démo pendant 8 à 12 semaines, seuls les correctifs de sécurité passent.
+## 03/11/2026 à 16h33 (Paris) : la v1.09 prend la main sur la démo (accord d'aurele à 16h27)
+- DayTrader_MT5_v109.mq5 et PasseV109.mq5 compilés par Claude : 0 erreur, 0 avertissement. Avant : aucune position, pas de journal.csv (aucun trade fermé en démo, donc aucun trade or passé la nuit).
+- 16h33 : aurele a lancé PasseV109. Rapport : compte DEMO, 0 position, 0 ordre, Algo Trading ACTIVÉ, « OK : DayTrader_MT5_v109 (re)lancé sur DE40 » à la place de la v1.08. TradeNotifier toujours sur EURUSD H1. etat.txt à 16h33 : coupe-circuit non, entrées autorisées.
+- En démo maintenant : v1.09, magics 26110900 à 26110904.
+
+## 03/11/2026 vers 16h55 (Paris) : journal mensuel avec la v1.08 et la v1.09 (demande d'aurele)
+- Onglet « v1.09 (or fermé à 22h45) : EN DÉMO », affiché en premier, et onglet « v1.08 » ajoutés. Bandeau : la démo tourne en v1.09 depuis 16h33. Sauvegarde : robuste/carnet_1an_avant_v109.json.
+- v1.08 = mêmes trades que la v1.07 (aucune règle de trading changée) : +96 870 € sur la dernière année à 1 000 €/trade.
+- v1.09 = trades de la v1.07 avec la sortie de l'or recalculée à 22h45 serveur (robuste/or_fermeture.py, 348 trades or sur 359 retrouvés, les 11 autres gardés tels quels) : 652 trades, 281 gagnants, 370 perdants, +92 640 € à 1 000 €/trade (−4 230 € par rapport à la v1.07), autant de mois gagnants que la v1.07, pire mois toujours mai 2026. Sortir 15 min plus tôt coûte un peu sur le papier, mais évite que l'or passe la nuit.
+
+## 03/11/2026 vers 16h55 (Paris) : la limite de perte du jour rejouée sur la v1.09 (demande d'aurele)
+- Onglet « v1.09 avec la limite de 600 €/jour » ajouté au journal mensuel : plus aucune entrée dès que la journée a perdu 3 fois la mise (trades fermés seulement ; le robot compte aussi les trades ouverts).
+- Dernière année à 1 000 €/trade : 642 trades au lieu de 652 (10 retirés sur 7 jours), 278 gagnants, 363 perdants, +94 080 € au lieu de +92 640 € (+1 440 €). Pire jour à 200 €/trade : −838 € au lieu de −1 090 €. La limite sert de ceinture de sécurité, elle change peu le résultat.
+- Pour comparer (non intégré) : limite à 2 fois la mise (400 €) +92 130 €, pire jour −686 € ; limite à 1 fois la mise (200 €, arrêt après la 1re perte du jour) +107 270 €, pire jour −628 €, mais 173 trades en moins. Ce dernier résultat est trouvé en regardant la même année : à tester sur des mois non vus avant d'y croire (un coupe-circuit après 2 pertes avait été rejeté le 02/11).
+
+## 03/11/2026 vers 17h (Paris) : limite de perte du jour testée sur des mois non vus → on garde 600 €, l'arrêt après 1 perte est REJETÉ
+- Test robuste/limite_jour_test.py : lignes de la v1.07/v1.09 (DAX1B, ORIB, ORTEND, DAXST, ORBREAK) de 2023 à 2026. P = 2023 → 02/11/2025 (mois jamais vus par la règle), L = dernière année. Plus d'entrée dès que les trades fermés du jour ont perdu la limite. Comparaison : retirer au hasard le même nombre de trades, 5 000 fois.
+- À 100 €/trade, sur P (1 862 trades, +24 390 € sans limite) : limite 3 fois la mise (= 600 € à 200 €/trade) −1 010 €, p = 0,78 ; limite 2 fois −1 210 €, p = 0,38 ; arrêt après la 1re perte −5 490 € (486 trades retirés), p = 0,41. Sur L : +200 €, +210 €, +1 570 € (p = 0,01).
+- Conclusion : l'arrêt après la 1re perte ne gagnait que sur la dernière année, il perd sur les 3 années d'avant. C'est de la chance, pas une règle. REJETÉ.
+- La limite actuelle (3 fois la mise) coûte presque rien (−1 010 € sur près de 3 ans, +200 € sur la dernière) et réduit le pire jour (−4,9 R → −4,2 R sur P ; −5,8 R → −4,2 R sur L). On la garde comme ceinture de sécurité. Rien ne change dans le robot.
+
+## 03/11/2026 vers 20h (Paris) : v1.10, Bitcoin et Ethereum (demande d'aurele) : PRÊTE, NON DÉPLOYÉE
+- MetaQuotes-Demo n'a aucun BTCUSD ni ETHUSD (12 202 symboles listés). aurele a choisi de rester chez ce broker et de passer par les ETF cotés aux heures de Wall Street (16h30-23h00 serveur, 15h30-22h00 Paris, lundi-vendredi, pas de week-end). ETHA est désactivé chez ce broker.
+- Export M15 de 10 ETF (script MQL5\Scripts\ExportCrypto.mq5, lancé par Claude depuis MetaEditor). Données : crypto/data/.
+- Test (crypto/etf_test.py, 6 familles, 8 ETF, conception avant 2025, validation 2025-2026, 100 €/trade) : seule la **cassure de canal** tient (9 réglages sur 9 gagnants sur les deux périodes pour FBTC, GBTC, ETHE, FETH, ETHW). Rejetés : supertrend (perd en 2025-26), élan de la journée, élan de la 1re demi-heure, Bollinger (perdent), cassure du range d'ouverture (instable).
+- Ligne K CRYPTOBRK : canal 50 bougies 15 min, stop 0,6 ATR 14 jours, sortie à la moyenne 50 ou à 22h45 serveur, signal dès 16h45 serveur. FBTC + ETHE. IBIT écarté (cent de spread plus lourd sur un prix de 44 $, ventes perdantes, nul avec coûts x 2).
+- FBTC + ETHE : avant 2025 189 trades +2 226 € ; 2025-26 464 trades (230 G / 234 P) +2 617 € ; dernière année 249 trades (127 G / 122 P) +2 246 €, 25 semaines gagnantes sur 51. Coûts x 2 : +3 979 €. Hasard : p = 0,0002. Détail : crypto/RESULTATS_CRYPTO.md.
+- v1.10 complète, dernière année : 901 trades, +11 510 € contre +9 264 € pour la v1.09 (+2 246 € à 100 €/trade, +22 460 € à 1 000 €/trade). Ajoutée au journal mensuel (sauvegarde robuste/carnet_1an_avant_v110.json).
+- Robot : sans_yen/DayTrader_MT5_v110.mq5, magics 26111000 à 26111006 (InpPrevMagicBase 26110900). Fermeture 19h45 serveur les jours où Wall Street ferme tôt (InpEarlyCloseDays). Fichiers : sans_yen/deploy110/ (robot, PasseV110, modèle). NON compilée, NON déployée, NON poussée : attend le oui d'aurele.
+
+## 06/11/2026 vers 20h (Paris) : limite de durée des trades (demande d'aurele) : REJETÉE
+- Test sur la v1.10, dernière année, 100 €/trade, mêmes entrées, sortie forcée après 30 min, 1 h ou 2 h (robuste/limite_duree.py, détail sans_yen/TEST_LIMITE_DUREE.md).
+- v1.10 actuelle +11 510 € ; 30 min max +356 € ; 1 h max +1 711 € ; 2 h max +2 097 €. Les lignes de tendance (DAX 1re bougie, supertrend DAX, or tendance, cassure de canal or) passent à zéro ou en perte : elles gagnent en durant. Seule l'Initial Balance or ne bouge presque pas.
+- Aucune nouvelle version créée. Démo v1.09 non touchée.
+
+## 06/11/2026 vers 21h20 (Paris) : v1.11, correctif « 2e ordre après redémarrage » : PRÊTE, NON DÉPLOYÉE
+- Vu en démo (v1.09) le 06/11 : ORIB pose un achat limite XAUUSD 1,2 lot à 4050,50 à 17h15. Le PC s'éteint à 20h19. Au redémarrage de 21h12, le robot a oublié cet ordre et en pose un 2e identique. Les 2 ordres sont annulés à 21h15 comme prévu (jamais exécutés, 0 €). Si le prix était revenu, le risque aurait été doublé (400 € au lieu de 200 €).
+- L ORIB : un ordre en attente déjà posé aujourd'hui (cette version ou celle d'avant) compte comme le trade du jour, et l'annulation de 22h15 serveur vise aussi les ordres de la version d'avant. Aucune règle de trading changée : résultats des tests identiques à la v1.10 (les tests ne simulent pas les redémarrages).
+- Robot : sans_yen/DayTrader_MT5_v111.mq5 (base v1.10), magics 26111100 à 26111106 (InpPrevMagicBase 26110900). NON compilée, NON déployée, NON poussée.
+
+## 10/11/2026 vers 18h30 (Paris) : « améliorer nos trades et nos gains » (demande d'aurele) → v1.12, mise par ligne : PRÊTE, NON DÉPLOYÉE
+- Constat n°1 : la démo v1.09 a fait 0 trade en 6 jours de bourse, parce que MetaTrader est presque toujours fermé (04/11 : 1 min, 05/11 : 8 s, 09/11 : 10 s, 10/11 : 8 s). Sur la dernière année, les 20 meilleurs trades (2 % des 901) rapportent +13 859 €, plus que le gain total (+11 510 €) : un robot éteint la moitié du temps tombe à +5 772 € en médiane.
+- M Mise par ligne (robuste/mises_par_ligne.py) : multiplicateurs choisis sur 2023 → 02/11/2025 seulement (avantage / variance par ligne, bornés 0,5 à 2, arrondis) : DAX1B 0,6, ORIB 2,3, ORTEND 0,6, DAXST 0,6, ORBREAK 0,9, CRYPTOBRK 1,5. Dernière année (jamais vue), 100 €/trade en moyenne : +11 817 € (mise égale +11 510 €), pire baisse −1 229 € (−1 660 €), pire semaine −622 € (−1 116 €), 31 semaines gagnantes sur 53 (29). Mêmes 901 trades, 408 G / 490 P. Hasard : 0,7 % des 5 040 répartitions des mêmes mises font aussi bien. À pire baisse égale, mises × 1,35 : +15 958 €.
+- Limites : sur 2023-25 la mise égale gagne environ 14 % de plus au total (gros gains du DAX), la v1.12 lisse sans créer d'avantage ; plus de poids sur ORIB (67 trades par an) ; une perte ORIB = 2,3 × la mise de base (460 € avec 200 €, pour une limite du jour de 600 €).
+- REJETÉS le même jour : crypto sans entrée après 18h (perd sur P), supertrend DAX sans l'heure perdante (elle change de période en période), ORBREAK dans un seul sens (le sens s'inverse). EN OBSERVATION : ORBREAK sans entrée après 17h Paris (P +240 €, p 0,13 ; L +437 €, p 0,013 ; perd sur P avec 16h).
+- Robot : sans_yen/DayTrader_MT5_v112.mq5 (base v1.11), magics 26111200 à 26111206, InpPrevMagicBase 26110900. Multiplicateurs à 1 = v1.11. NON compilée, NON déployée, NON poussée. Rapport : sans_yen/AMELIORER_GAINS.md.
+
+## 10/11/2026 vers 18h10 (Paris) : aurele choisit de passer la démo en v1.12 (carte de décision), fichiers prêts, EN ATTENTE du dépôt par aurele
+- Choix d'aurele sur la carte « Choisir la suite pour améliorer les gains du bot » : « Passer la démo en v1.12 » (mise moyenne inchangée, 200 € de base).
+- Fichiers : sans_yen/deploy112/ (DayTrader_MT5_v112.mq5, PasseV112.mq5 qui refuse s'il reste un trade ou un ordre d'une ancienne version, LanceDayTrader112.tpl). Petit correctif avant compilation : conversion (int) sur le MathMin de l'heure de fermeture des ETF.
+- Depuis cette session, le PC est en lecture seule pour Claude : c'est aurele qui dépose les 3 fichiers (robot dans MQL5\Experts, script et modèle dans MQL5\Scripts), compile (F7) et lance PasseV112. La v1.10, la v1.11 et la v1.12 n'ont encore jamais été compilées : en cas d'erreur, lire logs\metaeditor.log sur le PC et corriger.
+- Après le passage : vérifier MQL5\Files\passe_v112.txt et le journal du jour (7 lignes « Actif », magics 26111200 à 26111206, FBTC et ETHE acceptés).
+
+## 13/11/2026 vers 14h15 (Paris) : relevé de la démo du 10 au 13/11 et v1.13, correctif « taille des trades sur l'or » : PRÊTE, NON DÉPLOYÉE
+- Démo (toujours en v1.09, la v1.12 n'a pas été déposée) : 1 trade. Vente or ORBREAK 0,31 lot, ouverte le 10/11 à 17h58 (Paris) à 4 020,59, fermée le 11/11 à 15h39 à 4 017,34 : +89,58 € (+0,46 R selon le robot). Gardée 21h40, nuit comprise : MT5 n'était pas ouvert à 21h45 (fermeture de l'or), le robot l'a fermée au redémarrage du lendemain. Au pire du trade, l'or est monté jusqu'à 4 066,94 (46 $ contre nous).
+- MT5 n'a presque pas tourné : 7 s le 10/11 à 14h41, puis à partir de 17h58 ; 16 s le 11/11 ; 7 min le 12/11 ; ouvert depuis 11h49 le 13/11.
+- PROBLÈME TROUVÉ : TradeNotifier (calcul du broker, OrderCalcProfit) annonçait un risque de 1 738,84 € pour ce trade, le robot croyait 193,90 € (tick value du broker). Le gain réel (+89,58 € pour 3,25 $ × 0,31 lot) confirme le calcul du broker : le robot misait environ 9 fois trop sur l'or. Les R du journal du robot (MFE, MAE, résultat en R) sont aussi faussés d'autant.
+- v1.13 = v1.12 + correctif N : taille des lots et risque calculés par le broker (OrderCalcProfit), en gardant la valeur la plus prudente ; message dans le journal si les deux valeurs ne collent pas. Aucune règle d'entrée ou de sortie changée. Magics 26111300-306. Fichiers : sans_yen/DayTrader_MT5_v113.mq5 et sans_yen/deploy113/ (robot, PasseV113, LanceDayTrader113.tpl). Pas encore compilée.
+- 13/11 vers 14h10 (Paris) : aurele choisit « Installer la v1.13 » (carte de décision). Le dépôt sur le PC par Claude a été refusé (PC en lecture seule) : c'est aurele qui dépose, compile (F7) et lance PasseV113. EN ATTENTE.
+- 14/11 vers 12h40 (Paris) : sur demande d'aurele (« fait le passe la v13 »), Claude a compilé la v1.13 et PasseV113 dans MetaEditor sur le PC (0 erreur ; le plantage de la veille venait de MetaEditor, réglé en le relançant). MT5 n'est accessible qu'en lecture : aurele doit glisser PasseV113 sur le graphique DE40. EN ATTENTE.
+- 14/11 12h41 (Paris) : DÉMO PASSÉE EN v1.13. PasseV113 a retiré la v1.09 et posé la v1.13 sur DE40 (le rapport passe_v113.txt dit ECHEC car il a vérifié trop tôt, mais le journal MT5 montre « DayTrader_MT5_v113 loaded successfully » à 12h41:26). aurele l'a reposée à la main à 12h44 (même réglage). Magics 26111300-306, 7 lignes actives (dont CRYPTOBRK FBTC et ETHE), risques par ligne : DAX1B 120 €, ORIB 460 €, ORTEND 120 €, DAXST 120 €, ORBREAK 180 €, CRYPTOBRK 300 €. Algo Trading actif.
+
+## 19/11/2026 vers 16h55 (Paris) : journal mensuel mis à jour avec la v1.13 (demande d'aurele)
+- Ajout de la v1.13 (en démo depuis le 14/11 12h41) au journal mensuel, en tête de liste. Trades de test = ceux de la v1.12 (robuste/mises_par_ligne_trades.csv, colonne eur_v112) : le correctif N ne change aucun trade en test.
+- Dernière année (03/11/2025-02/11/2026), 100 €/trade en moyenne : 901 trades, 408 gagnants, 490 perdants, +11 817 € (v1.10 : +11 510 €), 31 semaines gagnantes et 22 perdantes (v1.10 : 29/24), pire semaine −622 € (v1.10 : −1 116 €), meilleure +1 947 €.
+- Notes du haut corrigées : la démo tourne en v1.13 (plus en v1.09). Script robuste/carnet_v113.py, sauvegarde robuste/carnet_1an_avant_v113.json.
+
+## 23/11/2026 vers 16h30 (Paris) : week-end perdant et v1.14 (PRÊTE, NON COMPILÉE, NON DÉPLOYÉE)
+- Démo du 20/11 au 23/11 : 5 trades fermés le 23/11, 0 gagnant, 5 perdants, −1 180,15 €. Capital : 99 198,39 €.
+  - Or ORTEND (ouvert le 20/11 à 9h00) : −92,08 €.
+  - Or ORBREAK (ouvert le 20/11 à 19h30) : −165,85 €.
+  - FBTC (ouvert le 20/11 à 16h30) : −376,40 €.
+  - ETHE (ouvert le 20/11 à 16h30) : −449,79 €.
+  - Or ORTEND (ouvert le 23/11 à 9h45) : −96,03 €.
+- Cause : le PC s'est éteint le 20/11 à 20h10 (Paris), avec 4 positions ouvertes. Elles valaient +633 € à 19h30. Elles sont restées ouvertes tout le week-end et ont touché leur stop à la réouverture.
+- Deuxième défaut : la perte au stop des ventes crypto a été de 376 € et 450 € pour 300 € prévus.
+- v1.14 = v1.13 + les correctifs suivants :
+  - O : stop recalé sur le vrai prix obtenu, et lots en trop fermés si le risque dépasse la mise de plus de 10 %.
+  - P : le vendredi, plus d'entrée et tout est fermé à 20h00 serveur, soit 19h Paris (InpFridayCloseHHMM, 0 = off).
+  - Q : si MT5 se ferme un vendredi, le robot ferme ses positions avant de s'arrêter.
+  - R : quand le marché est fermé, une seule tentative de fermeture toutes les 5 minutes au lieu d'une à chaque tick.
+  - S : cassures de canal, plus d'entrée dans les 15 minutes avant la fermeture.
+  - Magics 26111400-406. Fichier : sans_yen/DayTrader_MT5_v114.mq5.
+- Test sur la dernière année (03/11/2025 → 02/11/2026), à 100 €/trade (robuste/v114_test.py ; détail par semaine et par jour dans v114_semaines.csv et v114_jours.csv) :
+
+  | | v1.13 | v1.14 |
+  |---|---|---|
+  | Trades | 901 | 888 |
+  | Gagnants | 408 | 397 |
+  | Perdants | 490 | 491 |
+  | Total | +11 510 € | +10 674 € |
+  | Semaines gagnantes | 29/53 | 29/53 |
+  | Pire semaine | −1 116 € | −1 141 € |
+  | Pire baisse | −1 744 € | −1 882 € |
+
+  - Le coût vient de la fermeture du vendredi (robuste/vendredi_test.py) : fermer à 19h, 20h, 21h ou 22h serveur coûte de 777 € à 1 444 € par an.
+  - O, Q et R ne changent aucun trade en test, puisque le test suppose déjà le stop à la bonne distance du prix d'entrée.
+  - Le week-end du 20/11 a coûté à lui seul environ 1 700 € de différence (+633 € à −1 084 €).
+
+## 01/12/2026 vers 19h40 (Paris) : faux coupe-circuit et ordre limite oublié, correctifs T et U ajoutés à la v1.14 (toujours NON COMPILÉE, NON DÉPLOYÉE)
+- PC injoignable du 23/11 au 01/12. Rattrapage : 2 trades sur l'or, +421,50 €. Capital : 99 619,89 €.
+  - ORBREAK, vente ouverte le 25/11 à 12h45 : −121,14 €, stop touché à 21h22 pendant que MT5 était fermé.
+  - ORIB, vente : +542,64 €. L'ordre limite a été posé le 24/11 à 16h45. Il n'a jamais été annulé, puisque le PC était éteint à 20h39. Il a été exécuté le 26/11 à 3h34, puis l'objectif a été atteint à 11h35.
+  - Les deux trades ont été ajoutés à la main dans suivi_demo/corrections.csv. journal_demo.py accepte maintenant une correction qui décrit un trade entier.
+- Défaut 1 : le 27/11 à 12h57, MT5 a démarré avant d'être connecté au compte.
+  - Le robot a lu un capital de 0 €, en a conclu à une baisse de plus de 20 % et a déclenché le coupe-circuit.
+  - Le coupe-circuit est enregistré dans la variable globale DT_<compte>_kill : le robot ne prend plus de trade depuis.
+  - Pour le relancer : InpResetKillSwitch = true une fois, puis false.
+- Défaut 2 : l'ordre limite ORIB était en GTC. Il n'est annulé à 22h15 serveur que si MT5 tourne.
+- v1.14 complétée :
+  - T : un capital à 0 (compte pas encore connecté) est ignoré pour le coupe-circuit et pour le capital de début de journée.
+  - U : l'ordre limite ORIB est posé avec une expiration à 22h15 serveur chez le broker si le symbole l'accepte, sinon en GTC comme avant.
+- Aucun effet en test : ni l'un ni l'autre ne change les trades du test sur un an. Magics inchangés (26111400-406).
+- Attention : la variable globale du coupe-circuit est commune à v1.13 et v1.14. Il faut la remettre à zéro avant tout passage en v1.14.
